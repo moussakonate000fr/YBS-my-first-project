@@ -81,9 +81,13 @@ letter-spacing: 3px;
   color: #fff;
 }
 
-/* The link of the current page (class active) stays white too. */
+/*
+  The link of the current page (class active) stays white and gets a thin gold line
+  underneath, so visitors can see which page they are on.
+*/
 .navbar-nav .nav-link.active {
   color: #fff;
+  border-bottom: 2px solid var(--gold);
 }
 
 /* Any navbar link turns gold when the mouse is on it. */
