@@ -199,8 +199,21 @@ The CSS validator shows 4 warnings: "Due to their dynamic nature, CSS variables 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
 | Home | 72 to 83 | 95 | 77 | 100 |
-| Services | 72 to 77 | 95 | 100 | 100 |
+| Services | 72 to 81 | 95 | 100 | 100 |
 | Book | 75 to 87 | 96 | 77 | 100 |
+
+**Home**
+
+![Lighthouse results for the Home page](assets/images/readme/lighthouse-home.png)
+
+**Services**
+
+![Lighthouse results for the Services page](assets/images/readme/lighthouse.services.png)
+
+**Book**
+
+![Lighthouse results for the Book page](assets/images/readme/lighthouse.book.png)
+
 
 Tested on **mobile** (Lighthouse's hardest setting: slow phone and slow network). The Performance score changes a little each time I run it, so I give the range.
 
