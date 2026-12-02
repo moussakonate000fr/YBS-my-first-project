@@ -66,14 +66,17 @@ I planned wireframes for the 3 pages on phone, tablet and laptop before coding (
 
 ### Colours
 
-The design is inspired by the dark and gold look of [Icon Barbers](https://www.iconbarbers.co.uk/). The colours are saved as CSS variables in `:root`, so I can change them in one place.
+I chose dark and gold to give the shop a classic, premium barber look. The main colours are saved as CSS variables in `:root`, so I can change them in one place.
+
+![YBS colour palette](assets/images/readme/colours.png)
 
 | Name | Hex | Used for |
 |---|---|---|
-| Dark | #1a1a1a | Text, footer |
-| Light | #f7f5f2 | Page background |
-| Gold | #c9ad6e | Logo, titles, buttons, icons |
-| Grey | #6b6b6b | Small text |
+| Dark | #1a1a1a | Text, text on gold buttons |
+| Gold | #c9ad6e | Logo, titles, buttons, icons, active link line |
+| White | #ffffff | Page background, navbar links on the hero |
+| Light grey | #ededed | Contact form boxes |
+
 
 ### Fonts
 
